@@ -1,0 +1,1 @@
+{"id": "./", "name": "메리널스 키우기", "short_name": "메리널스", "lang": "ko", "start_url": "./", "scope": "./", "display": "standalone", "theme_color": "#eee9f7", "background_color": "#eee9f7", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]}
